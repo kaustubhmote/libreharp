@@ -7,6 +7,7 @@ Offline English spelling and grammar checking for LibreOffice Writer, powered by
 ## Install
 
 LibreHarp runs on Linux x86-64 and requires LibreOffice with Python 3.11 or later.
+The `.oxt` includes Harper and the helper for running custom Weir rules offline.
 
 1. Download the `.oxt` from the [latest LibreHarp release](https://github.com/kaustubhmote/libreharp/releases/latest).
 2. Add the OXT in LibreOffice's **Extension Manager** and restart LibreOffice.

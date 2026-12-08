@@ -2,6 +2,12 @@
 
 See the [testing guide](docs/TESTING.md) for verification steps and coverage.
 
+## 0.9.3
+
+- Updated the bundled engine and Weir helper to Harper 3.4.0. The rule browser lists six new rules, including checks for “holy grail” and “top dollar”. [Harper 3.4.0 release notes](https://github.com/Automattic/harper/releases/tag/v3.4.0)
+- Weir parse errors now include a line and column.
+- Kept replacement suggestions available for findings after emoji with Harper 3.4.0.
+
 ## 0.9.2
 
 - Updated the bundled engine and Weir helper to Harper 3.3.0. Harper ranks spelling suggestions using more of the surrounding context, and the rule browser lists 13 new rules.

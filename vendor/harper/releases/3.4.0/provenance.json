@@ -1,0 +1,25 @@
+{
+  "version": "3.4.0",
+  "source": "https://github.com/Automattic/harper/releases/tag/v3.4.0",
+  "asset": "harper-ls-x86_64-unknown-linux-gnu.tar.gz",
+  "archive_sha256": "d80ca6f932ee04e9bebf41b9089cad472a64978ed45d7e01283d872346e6ed70",
+  "binary_sha256": "1b5985e0bed8dfb4ef7d7edeae8730a9795e249c596dde35a09b8b6fe196ecf3",
+  "license": "Apache-2.0",
+  "license_sha256": "fbc8f1bffe04ab962340fabb1324d57d8b875070f67759d606516144ee53ac19",
+  "catalog_sha256": "0ed1181bcd6f447a971b58b8ad3509467d75d3d8bec5eb88987f9a8d1a90fb53",
+  "published_at": "2026-12-08T00:18:47Z",
+  "new_rules": [
+    "Alienate",
+    "HolyGrail",
+    "PreferIse",
+    "PreferIze",
+    "SameSimilarWay",
+    "TopDollar"
+  ],
+  "weir_core_commit": "4550b4729f43b331cd24b0ec60d487e739a3b35e",
+  "advanced_options": [
+    "diagnosticSeverity",
+    "isolateEnglish",
+    "maxFileLength"
+  ]
+}
